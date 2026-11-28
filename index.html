@@ -1,1 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>1stTune | Every Note from the Soul</title>
+<meta name="description" content="1stTune is an independent Tamil music label creating soulful music and connecting original songs with filmmakers and music partners.">
 
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:#080808;color:#eee;
+ font-family:Arial,Helvetica,sans-serif;
+ line-height:1.7
+}
+:root{--gold:#d5ad62;--muted:#aaa}
+a{color:inherit;text-decoration:none}
+header{
+ position:sticky;top:0;z-index:10;
+ background:rgba(8,8,8,.96);
+ border-bottom:1px solid #302516;
+ padding:18px 7%;
+ display:flex;justify-content:space-between;
+ align-items:center
+}
+.logo{font-size:27px;font-weight:800;letter-spacing:2px;color:var(--gold)}
+.logo span{color:white}
+nav{display:flex;gap:24px;font-size:13px}
+nav a:hover{color:var(--gold)}
+.hero{
+ min-height:570px;padding:110px 8%;
+ display:flex;flex-direction:column;
+ align-items:center;justify-content:center;
+ text-align:center;
+ background:radial-gradient(ellipse at center,#332617 0%,#15100b 38%,#080808 75%);
+}
+.hero .small{color:var(--gold);letter-spacing:5px;font-size:12px}
+.hero h1{font-size:clamp(54px,10vw,100px);line-height:1.2;
+ letter-spacing:5px;color:var(--gold);margin:18px 0}
+.hero h1 span{color:#fff}
+.tagline{font-size:clamp(16px,3vw,23px);letter-spacing:2px;color:#ddd}
+.hero p{color:#aaa;margin-top:18px;max-width:570px}
+.btn{
+ display:inline-block;margin-top:30px;
+ border:1px solid var(--gold);color:var(--gold);
+ padding:12px 28px;letter-spacing:1px;
+ transition:.3s
+}
+.btn:hover{background:var(--gold);color:#080808}
+section{padding:85px 8%;text-align:center}
+.section-label{color:var(--gold);font-size:12px;letter-spacing:4px}
+h2{font-size:clamp(27px,5vw,42px);margin:12px 0 22px}
+.gold{color:var(--gold)}
+.description{max-width:720px;margin:auto;color:var(--muted)}
+.about{background:#100e0b}
+.cards{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:20px;margin-top:40px;text-align:left
+}
+.card{
+ border:1px solid #40321f;padding:28px;
+ background:linear-gradient(145deg,#17130e,#0b0b0b)
+}
+.card .symbol{font-size:30px;color:var(--gold)}
+.card h3{color:var(--gold);margin:12px 0}
+.card p{font-size:14px;color:var(--muted)}
+.catalogue{background:#090909}
+.music-box{
+ max-width:650px;margin:35px auto 0;
+ padding:40px 20px;border:1px solid #40321f;
+ background:#111;text-align:center
+}
+.music-box .note{font-size:48px;color:var(--gold)}
+.music-box p{color:var(--muted)}
+.licensing{background:#100e0b}
+.contact{background:#090909}
+.contact p{color:var(--muted);margin:10px auto}
+footer{
+ padding:30px 7%;text-align:center;
+ border-top:1px solid #302516;
+ color:#888;font-size:12px
+}
+footer strong{color:var(--gold)}
+@media(max-width:600px){
+ header{padding:14px 5%;flex-wrap:wrap;gap:12px}
+ nav{gap:13px;flex-wrap:wrap;font-size:11px}
+ .hero{min-height:500px;padding:75px 6%}
+ section{padding:65px 6%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <a href="#" class="logo">1st<span>TUNE</span></a>
+ <nav>
+  <a href="#home">HOME</a>
+  <a href="#about">ABOUT</a>
+  <a href="#music">MUSIC</a>
+  <a href="#licensing">FILM MUSIC</a>
+  <a href="#contact">CONTACT</a>
+ </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="small">INDEPENDENT MUSIC LABEL</div>
+ <h1>1st<span>TUNE</span></h1>
+ <div class="tagline">Every Note from the Soul</div>
+ <p>Where emotions become melodies and every song tells a story.</p>
+ <a href="#music" class="btn">EXPLORE OUR MUSIC</a>
+</section>
+
+<section class="about" id="about">
+ <div class="section-label">OUR STORY</div>
+ <h2>About <span class="gold">1stTune</span></h2>
+ <p class="description">
+  1stTune is an independent Tamil music label dedicated to
+  soulful music, original lyrics and meaningful musical
+  experiences. We bring stories and emotions to life through
+  music, connecting creative ideas with listeners and filmmakers.
+ </p>
+ <div class="cards">
+  <div class="card">
+   <div class="symbol">♪</div>
+   <h3>Original Music</h3>
+   <p>Unique songs inspired by life, love, emotions and stories.</p>
+  </div>
+  <div class="card">
+   <div class="symbol">♫</div>
+   <h3>Tamil Creations</h3>
+   <p>Celebrating Tamil language, culture and musical expression.</p>
+  </div>
+  <div class="card">
+   <div class="symbol">✦</div>
+   <h3>Creative Partnerships</h3>
+   <p>Connecting original music with filmmakers and creative partners.</p>
+  </div>
+ </div>
+</section>
+
+<section class="catalogue" id="music">
+ <div class="section-label">LISTEN & DISCOVER</div>
+ <h2>Our <span class="gold">Music</span></h2>
+ <p class="description">
+  Discover the musical world of 1stTune. Our music catalogue
+  will feature original Tamil songs and independent creations.
+ </p>
+ <div class="music-box">
+  <div class="note">♫</div>
+  <h3 class="gold">Music Collection</h3>
+  <p>Our releases are coming soon.</p>
+ </div>
+</section>
+
+<section class="licensing" id="licensing">
+ <div class="section-label">MUSIC FOR CINEMA</div>
+ <h2>Film Music <span class="gold">Catalogue</span></h2>
+ <p class="description">
+  Looking for original Tamil songs for your next film or
+  creative project? 1stTune welcomes enquiries from film
+  producers, directors, music companies and media partners.
+ </p>
+ <a href="#contact" class="btn">ENQUIRE ABOUT MUSIC</a>
+</section>
+
+<section id="contact" class="contact">
+ <div class="section-label">LET'S CONNECT</div>
+ <h2>Contact <span class="gold">1stTune</span></h2>
+ <p>For music licensing, film song enquiries and collaborations.</p>
+ <a class="btn" href="mailto:1sttune@gmail.com">CONTACT US</a>
+</section>
+</main>
+
+<footer>
+ <strong>1stTUNE</strong><br>
+ Every Note from the Soul<br><br>
+ © 2026 1stTune. All rights reserved.
+</footer>
+
+</body>
+</html>
